@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf \"/c/Users/axelh/Desktop/proyectos/prointemare-landing/ .\" && echo \"Eliminado correctamente\")",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(timeout 15 npx sanity dev)",
+      "Bash(cd \"/c/Users/axelh/Desktop/proyectos/prointemare-landing\" && ls node_modules/@sanity/ 2>/dev/null | head -30)",
+      "Read(//c/c/Users/axelh/Desktop/proyectos/prointemare-landing/node_modules/**)",
+      "Bash(timeout 12 npx astro dev)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\axelh\\Desktop\\proyectos\\prointemare-landing\\ ."
+    ]
+  }
+}
